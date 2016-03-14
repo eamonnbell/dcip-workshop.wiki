@@ -1,11 +1,10 @@
-ex. 1
+## Goals
 
-Introduction to the Processing language
-
-ex. 2
-
-3D in Processing
-
-ex. 3
-
-More 3D in Processing 
+- Draw simple 2D objects to the screen
+- for loops
+- setup() vs. draw()
+- Draw simple 3D objects to the screen
+- PeasyCam
+- translate 
+- pushMatrix/popMatrix
+- simple OOP
