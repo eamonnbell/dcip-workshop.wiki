@@ -64,12 +64,11 @@ But you can define your own functions that do stuff. Mostly by calling on other 
 
 The keyword `void` indicates that the function does not provide a result its caller.
 
-Most Processing sketches two core functions whose actions *you* define. Otherwise they don't run.
+Most Processing sketches need two core functions whose actions *you* define. Otherwise they don't run.
 
 1. setup()
 2. draw()
 
-
 The setup() function is called once, when the sketch is run. 
 
-The draw() function is called on every frame render. 
+The draw() function is called on every frame render.
