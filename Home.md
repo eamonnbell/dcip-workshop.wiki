@@ -78,6 +78,7 @@ Oh, yeah. Semicolons. Lovingly misused in English by millions daily. In Processi
 
 > :book:  Give `size()` stuff that makes it break. What does Processing tell you has gone wrong? How useful is that information?
 
+It makes sense that `size()` goes in the `setup()` function definition, since we normally want the size of the window to stay the same. The `background()` function paints the whole window one color. That color is (255, 255, 255) a.k.a. white. For this workshop, colors seriously don't matter. If you know what RGBA is, great. If you know HTML colors then you can use them in Processing either, any time a function works with color-stuff. HTML colors like Papaya Whip (#FFEFD5).
 
 
 
