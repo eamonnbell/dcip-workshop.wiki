@@ -23,5 +23,29 @@ You can install the latest Peasycam from within Processing via the menus
 
 ## Exercise 0
 
+- Download the code examples for this workshop from https://github.com/eamonnbell/dcip-workshop/archive/master.zip
+- Unzip this file to somewhere handy and navigate to the `ex0` subfolder.
+- Double-click on `ex0.pde` to open the Processing *sketch*.
+
+A Processing *sketch* is not just a single file. It's: 
+
+- a main sketch file: SKETCH_NAME.pde
+- other .pde files defining custom classes
+- other .java files and data files
+- ...all inside a folder that has to be called SKETCH_NAME
+
+You can think of Processing as a subset of Java. So if you know Java, you know most Processing syntax. If you don't, no worries!
+
+
+***
+
+Question: Before you run the `ex0` sketch, what do you think it does?
+
+Question: Run the `ex0` sketch with the menu (or Ctrl-R). What does it do?
+
+***
+
+
+
 
 
