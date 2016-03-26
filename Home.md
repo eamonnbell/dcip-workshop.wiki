@@ -68,7 +68,11 @@ Most Processing sketches need two core functions whose actions *you* define. Oth
 1. `setup()`
 2. `draw()`
 
-The `setup()` function is called once, when the sketch is run. The `draw()` function is called on every frame render.
+We look at each in turn.
+
+## `setup()`
+
+The `setup()` function is called once, when the sketch is run. 
 
 > :question:  Look inside the definition of the `setup()` function in `ex1`. What do you think it does?
 
@@ -82,5 +86,6 @@ It makes sense that `size()` goes in the `setup()` function definition, since we
 
 For this workshop, colors seriously don't matter. If you know what RGBA is, great. If you know HTML colors then you can use them in Processing either, any time a function works with color-stuff. When in doubt, choose Papaya Whip (#FFEFD5). Actually, always use Papaya Whip.
 
+## `draw()`
 
-
+The `draw()` function is called on every frame render, pretty much as frequently as is possible. 
