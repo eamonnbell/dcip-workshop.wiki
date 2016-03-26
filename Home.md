@@ -115,3 +115,11 @@ The "stuff" that a function operates off of are called function **arguments** or
 - whose top left corner is __________ pixels down from the top left of the window
 - whose bottom right corner is __________ pixels over from the top left of the window
 - whose bottom right corner is bottom_right_y pixels down from the top left of the window
+
+## Other important functions you get to define
+
+Processing has a whole slew of optional functions with special names whose contents you get to define. Processing understands the special name of the function and executes its contents under certain pre-defined circumstances. 
+
+> :question:  Under what circumstances do you think instructions defined in a function called `keyPressed()` code is run? How about `mouseDragged()`?
+
+Because they "handle" what happens when a certain event (user, system, etc.) happens these special functions are sometimes called **event handlers**.
