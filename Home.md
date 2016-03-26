@@ -37,7 +37,7 @@ A Processing *sketch* is not just a single file. It's:
 You can think of Processing as a subset of Java. So if you know Java, you know most Processing syntax. If you don't, no worries!
 
 > :question:  Before you run the `ex0` sketch, what do you think it does?
->
+
 > :question:  Run the `ex0` sketch with the menu (or Ctrl-R). What does it do?
 
 `print_ln()` is a function. We know that 'cause it has parentheses in the mix. It takes stuff and sends it to the "console", which is the lower part of the Processing environment. 
@@ -46,3 +46,6 @@ You can think of Processing as a subset of Java. So if you know Java, you know m
 
 # Exercise 1
 
+We're done with the `ex0` sketch. Close it out and open up the `ex1` sketch by finding the right folder and opening up the sketch code. 
+
+Any more, I'm just going to assume that when we move on to Exercise n, you close down everything and open up the sketch `exn`. 
