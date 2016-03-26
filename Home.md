@@ -74,7 +74,7 @@ The `setup()` function is called once, when the sketch is run. The `draw()` func
 
 Oh, yeah. Semicolons. Lovingly misused in English by millions daily. In Processing (and some other languages) they're like a full stop. They say: here's the end of an instruction for you, expect another.
 
-> :book:  Make the drawing window really tall and skinny. Now make it really short and fat. What does this tell you about the stuff that `size()` expects you to give it?
+> :book:  Make the drawing window really tall and skinny. Now make it really short and fat. What does this tell you about order of stuff that `size()` expects you to give it?
 
 > :book:  Give `size()` that makes it break. What does Processing tell you has gone wrong? How useful is that information?
 
