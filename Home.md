@@ -21,7 +21,7 @@ You can install the latest Peasycam from within Processing via the menus
 - The main way I will test your understanding of the material covered so far is to ask you to tweak the code examples I give in some way to change the output
 - If you're stuck - don't worry! The workshop is designed to give you a taste of what's possible with Processing and to encourage you to follow up if you find it interesting.
 
-## Exercise 0
+# Exercise 0
 
 - Download the code examples for this workshop from https://github.com/eamonnbell/dcip-workshop/archive/master.zip
 - Unzip this file to somewhere handy and navigate to the `ex0` subfolder.
@@ -36,22 +36,13 @@ A Processing *sketch* is not just a single file. It's:
 
 You can think of Processing as a subset of Java. So if you know Java, you know most Processing syntax. If you don't, no worries!
 
-
-***
-
-:question:  Before you run the `ex0` sketch, what do you think it does?
-
-:question:  Run the `ex0` sketch with the menu (or Ctrl-R). What does it do?
-
-***
+> :question:  Before you run the `ex0` sketch, what do you think it does?
+>
+> :question:  Run the `ex0` sketch with the menu (or Ctrl-R). What does it do?
 
 `print_ln()` is a function. We know that 'cause it has parentheses in the mix. It takes stuff and sends it to the "console", which is the lower part of the Processing environment. 
 
-***
+> :book: Modify the code so that it sends the text `Hello world!` to the console ten times in a row. Be as clever or as straightforward as you like.
 
-:book: Modify the code so that it sends the text `Hello world!` to the console ten times in a row. Be as clever or as straightforward as you like.
-
-***
-
-
+# Exercise 1
 
