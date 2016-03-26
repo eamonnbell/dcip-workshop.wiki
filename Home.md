@@ -1,4 +1,4 @@
-# Step 0
+# Pre-requisites
 
 If you can complete this before the workshop, great!
 
@@ -14,4 +14,14 @@ Please don't use any of the later or earlier versions.
 You can install the latest Peasycam from within Processing via the menus
 
      Sketch > Import Library... > Add Library...
+
+## A note on this workshop
+
+- The goal of the workshop is to produce a 3D visualization of a toy dataset of Twitter status
+- The main way I will test your understanding of the material covered so far is to ask you to tweak the code examples I give in some way to change the output
+- If you're stuck - don't worry! The workshop is designed to give you a taste of what's possible with Processing and to encourage you to follow up if you find it interesting.
+
+## Exercise 0
+
+
 
