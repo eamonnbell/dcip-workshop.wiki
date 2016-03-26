@@ -45,7 +45,7 @@ You can think of Processing as a subset of Java. So if you know Java, you know m
 - strings - delimited by double quotations `"`
 - numbers - we only have to worry about integers (whole numbers) in this workshop
 
-> :book: Modify the code so that it sends the text `Hello world!` to the console ten times in a row. Be as clever or as straightforward as you like.
+> :book:  Modify the code so that it sends the text `Hello world!` to the console ten times in a row. Be as clever or as straightforward as you like.
 
 # Exercise 1
 
@@ -61,7 +61,6 @@ But you can define your own functions that do stuff. Mostly by calling on other 
           // stuff my_function does
      };
 
-
 The keyword `void` indicates that the function does not provide a result its caller.
 
 Most Processing sketches need two core functions whose actions *you* define. Otherwise they don't run.
@@ -69,6 +68,10 @@ Most Processing sketches need two core functions whose actions *you* define. Oth
 1. setup()
 2. draw()
 
-The setup() function is called once, when the sketch is run. 
+The setup() function is called once, when the sketch is run. The draw() function is called on every frame render.
 
-The draw() function is called on every frame render.
+> :question:  Look inside the definition of the setup() function in `ex1`. What do you think it does?
+
+> :book:  Make the drawing window really tall and skinny. Now make it really short and fat. What does this tell you about the stuff that `size()` expects you to give it?
+
+
