@@ -39,13 +39,19 @@ You can think of Processing as a subset of Java. So if you know Java, you know m
 
 ***
 
-Question: Before you run the `ex0` sketch, what do you think it does?
+:question:  Before you run the `ex0` sketch, what do you think it does?
 
-Question: Run the `ex0` sketch with the menu (or Ctrl-R). What does it do?
+:question:  Run the `ex0` sketch with the menu (or Ctrl-R). What does it do?
 
 ***
 
+`print_ln()` is a function. We know that 'cause it has parentheses in the mix. It takes stuff and sends it to the "console", which is the lower part of the Processing environment. 
 
+***
+
+:book: Modify the code so that it sends the text `Hello world!` to the console ten times in a row. Be as clever or as straightforward as you like.
+
+***
 
 
 
