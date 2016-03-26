@@ -72,6 +72,7 @@ The setup() function is called once, when the sketch is run. The draw() function
 
 > :question:  Look inside the definition of the setup() function in `ex1`. What do you think it does?
 
+
 > :book:  Make the drawing window really tall and skinny. Now make it really short and fat. What does this tell you about the stuff that `size()` expects you to give it?
 
 
