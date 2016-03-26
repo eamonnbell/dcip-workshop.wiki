@@ -61,7 +61,7 @@ But you can define your own functions that do stuff. Mostly by calling on other 
           // stuff my_function does
      };
 
-The keyword `void` indicates that the function does not provide a result its caller.
+The keyword `void` indicates that the function does not provide a result to its caller.
 
 Most Processing sketches need two core functions whose actions *you* define. Otherwise they don't run.
 
