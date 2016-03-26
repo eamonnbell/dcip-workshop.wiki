@@ -40,7 +40,7 @@ You can think of Processing as a subset of Java. So if you know Java, you know m
 
 > :question:  Run the `ex0` sketch with the menu (or Ctrl-R). What does it do?
 
-`print_ln()` is a function. We know that 'cause it has parentheses in the mix. It takes stuff and does things with it. In this case it sends the stuff you tell it to the "console", which is the lower part of the Processing environment. Stuff is a big category:
+`println()` is a function. We know that 'cause it has parentheses in the mix. It takes stuff and does things with it. In this case it sends the stuff you tell it to the "console", which is the lower part of the Processing environment. Stuff is a big category:
 
 - strings - delimited by double quotations `"`
 - numbers - we only have to worry about integers (whole numbers) in this workshop
@@ -52,6 +52,10 @@ You can think of Processing as a subset of Java. So if you know Java, you know m
 We're done with the `ex0` sketch. Close it out and open up the `ex1` sketch by finding the right folder and opening up the sketch code. 
 
 Any more, I'm just going to assume that when we move on to Exercise n, you close down everything and open up the sketch `exn`.
+
+The purpose of this exercise is to introduce you to certain fundamental programming concepts and how they are used in Processing.
+
+## Functions
 
 Functions like `print_ln()` do stuff. The stuff it does is already pre-determined by Processing.
 
