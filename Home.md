@@ -76,5 +76,8 @@ Oh, yeah. Semicolons. Lovingly misused in English by millions daily. In Processi
 
 > :book:  Make the drawing window really tall and skinny. Now make it really short and fat. What does this tell you about the stuff that `size()` expects you to give it?
 
+> :book:  Give `size()` that makes it break. What does Processing tell you has gone wrong? How useful is that information?
+
+
 
 
