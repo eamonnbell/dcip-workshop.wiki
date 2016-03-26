@@ -2,9 +2,9 @@
 
 If you can complete this before the workshop, great!
 
-Install Processing v. 2.2.1 for your platform.
+## Download and install Processing 2.2.1:
 
-## Download and install Processing:
+Please don't use any of the later or earlier versions.
 
 - [Windows (x64)](http://download.processing.org/processing-2.2.1-windows64.zip)
 - [Mac OS X](http://download.processing.org/processing-2.2.1-macosx.zip)
