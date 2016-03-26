@@ -127,3 +127,15 @@ Processing has a whole slew of optional functions with special names whose conte
 > :question:  Under what circumstances do you think instructions defined in a function called `keyPressed()` code is run? How about `mouseDragged()`?
 
 Because they "handle" what happens when a certain event (user, system, etc.) happens these special functions are sometimes called **event handlers**.
+
+> :book:  Run `ex1` and click your mouse in the draw window and drag it around.
+
+## Inside `mouseDragged()`
+
+What's going on inside this function? 
+
+First we declare three variables by telling Processing what kind of data (stuff) they hold. In all three cases, the variable is a whole number (integer) so the type declaration is `int`. 
+
+Just as there are special event handler functions with reserved names there are a couple of special variables that are reserved so that Processing expose certain details of the sketch to you in the code without having to write any functions to collect that data. When you type any of these reserved variable names, the Processing code editor will conveniently highlight them in pink.
+
+:book:  What are the special variables used in `ex1`? What information do you think each of them contains? 
