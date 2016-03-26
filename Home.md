@@ -12,5 +12,6 @@ Install Processing v. 2.2.1 for your platform.
 2. Install Peasycam
 
 You can install the latest Peasycam from within Processing via the menus
-    Sketch > Import Library... > Add Library...
+
+     Sketch > Import Library... > Add Library...
 
