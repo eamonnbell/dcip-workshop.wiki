@@ -89,3 +89,18 @@ For this workshop, colors seriously don't matter. If you know what RGBA is, grea
 ## `draw()`
 
 The `draw()` function is called on every frame render, pretty much as frequently as is possible. 
+
+OK, so Processing is like an animator's flip book. Any drawing that happens in the `draw()` function gets done over and over again, like on every page turn. 
+
+That way, if we fiddle with positions of thing on the fly, we'd get the illusion of motion. But if we don't, it looks like things are static. Which is fine, but it's important to remember that all those red squares are really being redrawn up to 60 times a second. 
+
+Another metaphor. Processing is also a bit like a kid who can only handle one color (or thickness, kind, etc.) of crayon at a time. So, for instance, to get Processing to build up a complex image with many components, imagine instructing this kid:
+
+1. pick up a green pen
+2. draw a rectangle
+3. pick up a red pen (implicitly, kid puts down green pen, right?)
+4. draw a bunch more rectangles 
+
+> :question: Now look at the code in the `draw()` function. If colors are specified by a sequence of three numbers which tell you the balance of red, green, and blue in the mix respectively, what function name corresponds roughly to the 'pick up a ____ pen' effect described above?
+
+
