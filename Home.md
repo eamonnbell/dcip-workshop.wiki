@@ -57,7 +57,7 @@ The purpose of this exercise is to introduce you to certain fundamental programm
 
 ## Functions
 
-Functions like `print_ln()` do stuff. The stuff it does is already pre-determined by Processing.
+Functions like `println()` do stuff. The stuff it does is already pre-determined by Processing.
 
 But you can define your own functions that do stuff. Mostly by calling on other functions, but it's still useful. The syntax for function definition involves brackets - the curly one: `{`. It looks something like this:
 
