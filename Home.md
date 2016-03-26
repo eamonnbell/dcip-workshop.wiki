@@ -103,4 +103,15 @@ Another metaphor. Processing is also a bit like a kid who can only handle one co
 
 > :question: Now look at the code in the `draw()` function. If colors are specified by a sequence of three numbers which tell you the balance of red, green, and blue in the mix respectively, what function name corresponds roughly to the 'pick up a ____ pen' effect described above?
 
+## `rect()`
 
+> :book:  Mess with the stuff that the first `rect()` function operates on (the stuff between parentheses) so that you make the green square larger.
+
+The "stuff" that a function operates off of are called function **arguments** or **parameters**.
+
+`rect(top_left_x, top_left_y, botttom_right_x, bottom_right_y)` draws a rectangle:
+
+- whose top left corner is top_left_x pixels over from the top left of the window
+- whose top left corner is __________ pixels down from the top left of the window
+- whose bottom right corner is __________ pixels over from the top left of the window
+- whose bottom right corner is bottom_right_y pixels down from the top left of the window
