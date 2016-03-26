@@ -138,4 +138,12 @@ First we declare three variables by telling Processing what kind of data (stuff)
 
 Just as there are special event handler functions with reserved names there are a couple of special variables that are reserved so that Processing expose certain details of the sketch to you in the code without having to write any functions to collect that data. When you type any of these reserved variable names, the Processing code editor will conveniently highlight them in pink.
 
-:book:  What are the special variables used in `ex1`? What information do you think each of them contains? 
+> :book:  What are the special variables used in `ex1`? What information do you think each of them contains? 
+
+`ellipse()` draws an ellipse centered around the co-ordinates specified in the first two **arguments**. An ellipse has a semi-major and a semi-minor radius. These are specified in the next two arguments to the function.
+
+> :question: An circle is a special case of an ellipse such the major and minor axes are __________
+
+> :book: Modify the code so that the `ellipse()` function so that instead of drawing blue circles when the mouse is dragged, it draws an oval shape of the color of your choice.
+
+
