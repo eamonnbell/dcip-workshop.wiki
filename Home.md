@@ -65,12 +65,12 @@ The keyword `void` indicates that the function does not provide a result its cal
 
 Most Processing sketches need two core functions whose actions *you* define. Otherwise they don't run.
 
-1. setup()
-2. draw()
+1. `setup()`
+2. `draw()`
 
-The setup() function is called once, when the sketch is run. The draw() function is called on every frame render.
+The `setup()` function is called once, when the sketch is run. The `draw()` function is called on every frame render.
 
-> :question:  Look inside the definition of the setup() function in `ex1`. What do you think it does?
+> :question:  Look inside the definition of the `setup()` function in `ex1`. What do you think it does?
 
 Oh, yeah. Semicolons. Lovingly misused in English by millions daily. In Processing (and some other languages) they're like a full stop. They say: here's the end of an instruction for you, expect another.
 
