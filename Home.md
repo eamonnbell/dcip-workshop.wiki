@@ -152,9 +152,9 @@ Just as there are special event handler functions with reserved names there are 
 
 This is the "Hello, world!" of 3D drawing. Making a box appear on screen.
 
-:question: Skim the code for `ex2`. Which line contains the function that draws the box?
+> :question: Skim the code for `ex2`. Which line contains the function that draws the box?
 
-:book: Meddle with the arguments for the function that draws the box. What does each parameter do?
+> :book: Meddle with the arguments for the function that draws the box. What does each parameter do?
 
 Unlike `rect()`, 3D drawing functions like `box()` tend not take positions as arguments. In general, their arguments specify the geometry of the object being drawn: its dimensions and shape.
 
@@ -165,7 +165,26 @@ As a consequence, we can think of drawing 3D objects to the screen as a two step
 
 The model of the kid with one pen at a time still holds, so we can modify the above list to look something like this:
 
-0. tell Processing what kind of color, texture, etc.
-1. tell Processing where we want the object to appear
-2. tell Processing what object of what size/dimension
+1. tell Processing what kind of color, texture, etc.
+2. tell Processing where we want the object to appear
+3. tell Processing what object you want of what size/dimension
+
+Step 2. is achieved by applying **transformations** to the scene. 
+
+## `translate()`
+
+## `rotateX()` and friends
+
+Unsurprisingly,
+
+- `rotateX()` rotates everything around the X-axis
+- `rotateY()` rotates everything around the Y-axis
+- `rotateZ()` rotates everything around the Z-axis
+
+
+Arguments to `rotate_()` functions are specified in radians. There are 2π radians in a circle. 
+
+> :book: Modify the arguments of at least two of the rotate functions so that the cube changes its orientation in space in response to the location of the mouse cursor. Hint: Processing provides special variables with reserved names that are highlighted pink in the code editor, which hold information concerning the sketch, including mouse position.
+
+> :book: :exclamation: *Bonus*
 
