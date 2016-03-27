@@ -212,7 +212,16 @@ From the Processing documentation:
 
 This is a really important thing to note.
 
-# Exercise 3
+# Exercise 2a
 
+One advantage of 3D visualizations is that they allow the user to inspect representations of data from a variety of different angles. Normally, we consider the user as the operator of a camera which looks in on the scene. 
 
+By making the rotation of the cube respond to mouse input we can emulate the movement of a camera. In order to do that we have to take into consideration the relative motion of all the components in the scene, which is tiresom. Processing proves a `camera()` function, but even that is a little bit cumbersome: we would have to write event handlers for mouse and keyboard input. 
 
+Fortunately, we can take advantage of a contributed library called PeasyCam, which will take care of all this on our behalf. By adding a couple of lines of code to our sketch, we have a sensible camera model which is controlled by mouse input.
+
+We don't have time to describe every aspect of the newly-added code.
+
+> :question:
+
+> :book:  Change the arguments to the translate function so that the cube is now back in the center of the camera's notional field of view.
