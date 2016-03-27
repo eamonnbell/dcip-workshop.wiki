@@ -150,7 +150,7 @@ Just as there are special event handler functions with reserved names there are 
 
 # Exercise 2
 
-This is the "Hello, world!" of 3D drawing. Making a box appear on screen.
+This is the "Hello, world!" of 3D drawing. Making a box appear on screen. Notice that we have added an additional argument to the `size()` function in the `void()` code block, which tells Processing how we want it to deal with drawing in 3D.
 
 > :question: Skim the code for `ex2`. Which line contains the function that draws the box?
 
@@ -206,9 +206,13 @@ From the Processing documentation:
 
 > Transformations are cumulative and apply to everything that happens after and subsequent calls to the function accumulates the effect. For example, calling translate(50, 0) and then translate(20, 0) is the same as translate(70, 0). Likewise, calling rotate(PI/2.0) once and then calling rotate(PI/2.0) a second time is the same as a single rotate(PI). 
 
-> *All transformations are reset when draw() begins again.* 
+(From https://processing.org/reference/translate_.html, https://processing.org/reference/rotate_.html)
 
-https://processing.org/reference/translate_.html
-https://processing.org/reference/rotate_.html
+> **All transformations are reset when draw() begins again.**
 
->  
+This is a really important thing to note.
+
+# Exercise 3
+
+
+
