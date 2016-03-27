@@ -173,6 +173,18 @@ Step 2. is achieved by applying **transformations** to the scene.
 
 ## `translate()`
 
+Translation is a linear motion with respect to each of the three dimensional planes. 
+
+Just as in 2D, the point corresponding to the origin with (0, 0, 0) is in the top left corner of the drawing screen. So to get our cube in to the center of the frame, we `translate()` it 
+
+- over `width / 2` pixels from the right
+- down `height / 2` pixels from the top
+- +/- 0 pixels towards to the viewer
+
+:book:  Change the value in the third argument to the `translate()` function in `ex2`. If the third argument is larger, then the box appears ________.
+
+:book:  Add another box to the scene
+
 ## `rotateX()` and friends
 
 Unsurprisingly,
