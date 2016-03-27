@@ -147,3 +147,25 @@ Just as there are special event handler functions with reserved names there are 
 > :book: Modify the code so that the `ellipse()` function so that instead of drawing blue circles when the mouse is dragged, it draws an oval shape of the color of your choice.
 
 > :book:  Did you notice the "extra" fourth argument to the `color()` function? Fiddle with it and find out what it does.
+
+# Exercise 2
+
+This is the "Hello, world!" of 3D drawing. Making a box appear on screen.
+
+:question: Skim the code for `ex2`. Which line contains the function that draws the box?
+
+:book: Meddle with the arguments for the function that draws the box. What does each parameter do?
+
+Unlike `rect()`, 3D drawing functions like `box()` tend not take positions as arguments. In general, their arguments specify the geometry of the object being drawn: its dimensions and shape.
+
+As a consequence, we can think of drawing 3D objects to the screen as a two step process:
+
+1. tell Processing where we want the object to appear
+2. tell Processing what object of what size/dimension
+
+The model of the kid with one pen at a time still holds, so we can modify the above list to look something like this:
+
+0. tell Processing what kind of color, texture, etc.
+1. tell Processing where we want the object to appear
+2. tell Processing what object of what size/dimension
+
