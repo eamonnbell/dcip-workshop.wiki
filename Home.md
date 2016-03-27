@@ -181,9 +181,9 @@ Just as in 2D, the point corresponding to the origin with (0, 0, 0) is in the to
 - down `height / 2` pixels from the top
 - +/- 0 pixels towards to the viewer
 
-:book:  Change the value in the third argument to the `translate()` function in `ex2`. If the third argument is larger, then the box appears ________.
+> :book:  Change the value in the third argument to the `translate()` function in `ex2`. If the third argument is larger, then the box appears ________.
 
-:book:  Add another box to the scene
+> :book:  Add another box to the scene
 
 ## `rotateX()` and friends
 
@@ -198,5 +198,17 @@ Arguments to `rotate_()` functions are specified in radians. There are 2π radia
 
 > :book: Modify the arguments of at least two of the rotate functions so that the cube changes its orientation in space in response to the location of the mouse cursor. Hint: Processing provides special variables with reserved names that are highlighted pink in the code editor, which hold information concerning the sketch, including mouse position.
 
-> :book: **Bonus** Here is the syntax for a function provided by Processing called `map(value, start1, stop1, start2, stop2)`. What do you think it does? Use it to modify `ex2` so that one traversal of the entire screen by the mouse on one axis corresponds to exactly one 360° rotation of the cube in some direction. 
+> :book: **Bonus** Here is the syntax for a function provided by Processing called `map(value, start1, stop1, start2, stop2)`. What do you think it does? Use it to modify `ex2` so that one traversal of the entire screen by the mouse on one axis corresponds to exactly one 360° rotation of the cube in some direction.
 
+## More on transformations.
+
+From the Processing documentation:
+
+> Transformations are cumulative and apply to everything that happens after and subsequent calls to the function accumulates the effect. For example, calling translate(50, 0) and then translate(20, 0) is the same as translate(70, 0). Likewise, calling rotate(PI/2.0) once and then calling rotate(PI/2.0) a second time is the same as a single rotate(PI). 
+
+> *All transformations are reset when draw() begins again.* 
+
+https://processing.org/reference/translate_.html
+https://processing.org/reference/rotate_.html
+
+>  
