@@ -273,8 +273,8 @@ Notice that this object declaration is outside any of the core function definiti
 
 The colon can be read as "in". So:
 
-for    (each) row in the rows of the Table called t:
-    print to the console the
+for (each) row in the rows of the Table called t:
+  - print to the console the contents of the "amount" field (understood as an int)
 
 ```java
  for (TableRow row : t.rows()) {
