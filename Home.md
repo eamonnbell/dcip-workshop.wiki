@@ -261,11 +261,20 @@ Fortunately, Processing provides built-in objects and methods for reading tabula
 
 This example, though short, introduces some important concepts in Java/Processing.
 
-> :question:  If `int number_of_balloons;` tells Processing that the variable `number_of_balloons` is of type `int` (integer = whole number), what does `Table t;` do? Notice that this line is outside any of the core function definitions. This is because we need it to be "visible" to both the `setup()` function, and later, the `draw()` function (even though there's nothing there yet).
+> :question:  If `int number_of_balloons;` tells Processing that the variable `number_of_balloons` is of type `int` (integer = whole number), what does `Table t;` do? 
+
+Notice that this object declaration is outside any of the core function definitions. This is because we need it to be "visible" to both the `setup()` function, and later, the `draw()` function (even though there's nothing there yet).
 
 `loadTable()` is a convenience function that returns a `Table` object. The first argument to `loadTable()` says where the file is located; the second argument to `loadTable()` is optional. If it's included, and set to `"header"`, then the table loader knows that the first row of the .csv file being loaded contains the column header names.
 
-## `for` loops
+## Fancy `for` loops
+
+> :question:  Examine the snippet of code below. What functions have you seen before? What do they do? Can you guess what this snippet does?
+
+The colon can be read as "in". So:
+
+for    (each) row in the rows of the Table called t:
+    print to the console the
 
 ```java
  for (TableRow row : t.rows()) {
