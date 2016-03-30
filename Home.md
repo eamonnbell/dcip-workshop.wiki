@@ -293,6 +293,41 @@ Before we dive into the code, we have to introduce a new class unique to Process
 
 > :question: What kinds of physical properties/quantities are suitable for representation in a `PVector`?
 
+The next thing we'll do introduce the syntax for creating classes in Processing. A class is a cookie-cutter for a thing of a certain kind. It provides the blueprints for complex objects which have (and I'm not using these terms in a technical way): 
+
+- properties
+- behaviors
+
+So a car has a bunch of properties: stick-shift or automatic; two-wheel or all-wheel drive; maximum speed; number of seats... We use variables to keep track of these kinds of properties in a class which models a car. When variables are used in this way, inside a class, they are sometimes called **fields**.
+
+It also has a load of behaviors. We define functions inside the car class to perform these behaviors. Functions defined inside classes are sometimes called **methods**.
+
+A little bit like when started using Processing and we had to defined some special functions (`setup()` and `draw()`), to code a fully functioning class in Processing (Java), we are obliged to define a special method that had has the same name as the class. This special function is called the **constructor**. It is like the "boot-up" sequence for the class anytime it gets instantiated.
+
+Look at the class definition for a class called Box (all classes get names that start with capital letters) and notice where the fields, methods, and constructor are defined.
+
+```java
+class Box {
+  // FIELDS
+  PVector location;
+  PVector size;
+  
+  // CONSTRUCTOR
+  Box(PVector location_) {
+    location = location_;
+    size = new PVector(15, 15, 15);
+  }
+
+  // METHODS (just one)
+  void display() {
+    pushMatrix();
+    translate(location.x, location.y, location.z);
+    box(size.x, size.y, size.z);
+    popMatrix();
+  }
+}
+```
+
 > :book:  Write a new class called `Blob` which implements the `DisplayPrimitive` interface to display a sphere on the screen at `PVector location` with radius `int size`.
 
 
