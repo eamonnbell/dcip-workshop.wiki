@@ -289,7 +289,12 @@ The goal of this exercise is to introduce some features of Processing that allow
 
 Before we dive into the code, we have to introduce a new class unique to Processing that is exceptionally useful: `PVector`. It's so commonly used, we could even consider it a data type fundamental to Processing, like `String` or `ArrayList`.
 
->  A `PVector` describes a two or three dimensional vector, specifically a Euclidean (also known as geometric) vector. A vector is an entity that has both magnitude and direction. The datatype, however, stores the components of the vector (x, y for 2D, and x, y, z for 3D). 
+>  A `PVector` describes a two or three dimensional vector, specifically a Euclidean (also known as geometric) vector. A vector is an entity that has both magnitude and direction. The datatype, however, stores the components of the vector (x, y for 2D, and x, y, z for 3D).
+
+> :question: What kinds of physical properties/quantities are suitable for representation in a `PVector`?
 
 > :book:  Write a new class called `Blob` which implements the `DisplayPrimitive` interface to display a sphere on the screen at `PVector location` with radius `int size`.
+
+
+
 
