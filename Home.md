@@ -228,7 +228,7 @@ From the PeasyCam documentation:
 
 The default looked-at point has implications for how we arrange our scene.
 
-> :question:  Run the sketch and move the camera around using the mouse. Notice that the camera is not directed at the cube we want to view. What is the location of the cube in 3D space? What is the location of the looked-at focal point of PeasyCam.
+> :question:  Run the sketch and move the camera around using the mouse. Notice that the camera is not directed at the cube we want to view. What is the location of the cube in 3D space? What is the location of the looked-at focal point of PeasyCam?
 
 > :book:  Change the arguments to the translate function so that the cube is now back in the center of the camera's notional field of view.
 
