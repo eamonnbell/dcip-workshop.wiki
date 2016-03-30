@@ -220,8 +220,12 @@ By making the rotation of the cube respond to mouse input we can emulate the mov
 
 Fortunately, we can take advantage of a contributed library called PeasyCam, which will take care of all this on our behalf. By adding a couple of lines of code to our sketch, we have a sensible camera model which is controlled by mouse input.
 
-We don't have time to describe every aspect of the newly-added code.
+We don't have time to describe every aspect of the newly-added code. However, it's important to understand the camera model that PeasyCam uses and the mouse bindings used to control the camera.
 
-> :question:
+From the PeasyCam documentation:
+
+> a mouse left-drag will rotate the camera around the subject, a right drag will zoom in and out, and a middle-drag will pan. A double-click restores the camera to its original position. **The PeasyCam is positioned on a sphere whose radius is the given distance from the look-at point. Rotations are around axes that pass through the looked-at point.**
+
+> :question:  
 
 > :book:  Change the arguments to the translate function so that the cube is now back in the center of the camera's notional field of view.
