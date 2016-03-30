@@ -233,3 +233,10 @@ The default looked-at point has implications for how we arrange our scene.
 > :book:  Change the arguments to the translate function so that the cube is now back in the center of the camera's notional field of view.
 
 (We can also add arguments to the PeasyCam constructor to change the looked-at point.) 
+
+# Exercise 4
+
+The goal of this exercise is to introduce the functions `pushMatrix()` and `popMatrix()`. 
+
+In this scene we have a cube of cubes. Imagine how we would put this together. First we'd build out a line of n cubes in the direction of the x-axis. Then we'd like that line to be replicated n times along the plane orthogonal to the x plane. That gives us a sheet of cubes, which we'd finally like to be replicated n times in along the plane orthogonal to that new sheet. This gives us a total of $n^3$ cubes. Cute.  
+
