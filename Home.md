@@ -268,7 +268,7 @@ Notice that this object declaration is outside any of the core function definiti
 
 `loadTable()` is a convenience function that returns a `Table` object. The first argument to `loadTable()` says where the file is located; the second argument to `loadTable()` is optional. If it's included, and set to `"header"`, then the table loader knows that the first row of the .csv file being loaded contains the column header names.
 
-## Fancy `for` loops
+## Fancy `for` loops (again)
 
 > :question:  Examine the snippet of code below. What functions have you seen before? What do they do? Can you guess what this snippet does?
 
@@ -285,4 +285,7 @@ for (each) row in the rows of the Table called t:
 
 # Exercise 4a 
 
-The goal of this exercise is to introduce some features of Processing that allow for object-oriented programming.  
+The goal of this exercise is to introduce some features of Processing that allow for object-oriented programming.
+
+:book:  Write a new class called `Blob` which implements the `DisplayPrimitive` interface to display a sphere on the screen at `PVector location` with radius `int size`.
+
