@@ -250,12 +250,13 @@ Imagine doing a translation operation, `translate(10, 0, 0)`. This moves the "pe
 
 Every `pushMatrix()` call must have a corresponding `popMatrix()` call after you've done all your operations in the new local co-ordinate system. Nesting subsequent calls to `pushMatrix()` and `popMatrix()` allows you to "scope" transformations, just like with variables. Basically, it means that transformations have a local effect.
 
+Another way to think about stacking transformations is to notice that they can be used to group 3D objects in a scene, where groups are implicitly defined by the local scopes of transformations. That way, we can give objects in a group a common fate which is coherent with their identity as a collection. In turn, groups of groups (nested calls to `pushMatrix()`) can be used to move the groups wholesale throughout the space.
+
 # Exercise 5
 
 We need to start getting data into Processing. We will be reading data from a .csv (comma-separated values) file. We store data files in `data` subdirectory in the sketch folder. 
 
 > :book:  Take a look at the demo data [here](https://github.com/eamonnbell/dcip-workshop/blob/master/ex5/data/data.csv).
-
 
 Fortunately, Processing provides built-in objects and methods for reading tabular data from the disk. 
 
@@ -282,3 +283,6 @@ for (each) row in the rows of the Table called t:
   }  
 ```
 
+# Exercise 4a 
+
+The goal of this exercise is to introduce some features of Processing that allow for object-oriented programming.  
