@@ -238,5 +238,13 @@ The default looked-at point has implications for how we arrange our scene.
 
 The goal of this exercise is to introduce the functions `pushMatrix()` and `popMatrix()`. 
 
-In this scene we have a cube of cubes. Imagine how we would put this together. First we'd build out a line of n cubes in the direction of the x-axis. Then we'd like that line to be replicated n times along the plane orthogonal to the x plane. That gives us a sheet of cubes, which we'd finally like to be replicated n times in along the plane orthogonal to that new sheet. This gives us a total of $n^3$ cubes. Cute.  
+In this scene we have a cube of cubes. Imagine how we would put this together. First we'd build out a line of n cubes in the direction of the x-axis. Then we'd like that line to be replicated n times along the plane orthogonal to the x plane. That gives us a sheet of cubes, which we'd finally like to be replicated n times in along the plane orthogonal to that new sheet. This gives us a total of n³ cubes. Cute.
+
+To achieve the cube of cubes, we could just compute the expected co-ordinates of each cube and apply a translation for each cube. But we want to 1. reduce the number of transformation op's to the minimum; and 2. model the generative process described above accurately.
+
+To do so, we introduce the idea of a matrix stack.
+
+>  The `pushMatrix()` function saves the current coordinate system to the stack and `popMatrix()` restores the prior coordinate system. `pushMatrix()` and `popMatrix()` are used in conjunction with the other transformation functions and may be embedded to control the scope of the transformations.
+
+ 
 
