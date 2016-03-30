@@ -257,21 +257,19 @@ We need to start getting data into Processing. We will be reading data from a .c
 > :book:  Take a look at the demo data [here](https://github.com/eamonnbell/dcip-workshop/blob/master/ex5/data/data.csv).
 
 
-Fortunately, Processing provides built-in objects and methods for reading tabular data from the disk.
+Fortunately, Processing provides built-in objects and methods for reading tabular data from the disk. 
 
-java
-```
-Table t;
+This example, though short, introduces some important concepts in Java/Processing.
 
-void setup() {
-  t = loadTable("data/data.csv", "header");
-  
-  for (TableRow row : t.rows()) {
+> :question:  If `int number_of_balloons;` tells Processing that the variable `number_of_balloons` is of type `int` (integer = whole number), what does `Table t;` do? Notice that this line is outside any of the core function definitions. This is because we need it to be "visible" to both the `setup()` function, and later, the `draw()` function (even though there's nothing there yet).
+
+`loadTable()` is a convenience function that returns a `Table` object. The first argument to `loadTable()` says where the file is located; the second argument to `loadTable()` is optional. If it's included, and set to `"header"`, then the table loader knows that the first row of the .csv file being loaded contains the column header names.
+
+## `for` loops
+
+```java
+ for (TableRow row : t.rows()) {
     println(row.getInt("amount"));
   }  
-}
-
-void draw() {
-}
 ```
 
