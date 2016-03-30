@@ -254,7 +254,24 @@ Every `pushMatrix()` call must have a corresponding `popMatrix()` call after you
 
 We need to start getting data into Processing. We will be reading data from a .csv (comma-separated values) file. We store data files in `data` subdirectory in the sketch folder. 
 
-:book: Take a look at the demo data [here](https://github.com/eamonnbell/dcip-workshop/blob/master/ex5/data/data.csv).
+> :book:  Take a look at the demo data [here](https://github.com/eamonnbell/dcip-workshop/blob/master/ex5/data/data.csv).
 
 
+Fortunately, Processing provides built-in objects and methods for reading tabular data from the disk.
+
+java
+```
+Table t;
+
+void setup() {
+  t = loadTable("data/data.csv", "header");
+  
+  for (TableRow row : t.rows()) {
+    println(row.getInt("amount"));
+  }  
+}
+
+void draw() {
+}
+```
 
