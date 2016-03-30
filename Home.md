@@ -250,3 +250,11 @@ Imagine doing a translation operation, `translate(10, 0, 0)`. This moves the "pe
 
 Every `pushMatrix()` call must have a corresponding `popMatrix()` call after you've done all your operations in the new local co-ordinate system. Nesting subsequent calls to `pushMatrix()` and `popMatrix()` allows you to "scope" transformations, just like with variables. Basically, it means that transformations have a local effect.
 
+# Exercise 5
+
+We need to start getting data into Processing. We will be reading data from a .csv (comma-separated values) file. We store data files in `data` subdirectory in the sketch folder. 
+
+:book: Take a look at the demo data [here](https://github.com/eamonnbell/dcip-workshop/blob/master/ex5/data/data.csv).
+
+
+
