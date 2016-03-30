@@ -244,7 +244,9 @@ To achieve the cube of cubes, we could just compute the expected co-ordinates of
 
 To do so, we introduce the idea of a matrix stack.
 
->  The `pushMatrix()` function saves the current coordinate system to the stack and `popMatrix()` restores the prior coordinate system. `pushMatrix()` and `popMatrix()` are used in conjunction with the other transformation functions and may be embedded to control the scope of the transformations.
+>  The `pushMatrix()` function saves the current coordinate system to the [matrix] stack and `popMatrix()` restores the prior coordinate system. `pushMatrix()` and `popMatrix()` are used in conjunction with the other transformation functions and may be embedded to control the scope of the transformations.
 
- 
+Imagine doing a translation operation, `translate(10, 0, 0)`. This moves the "pen" in 3D space +10 pixels in the x-axis away from the true origin. Then I call `pushMatrix()`. It's like resetting the origin for all subsequent translations. So when I call `translate(0, 10, 0)`, and draw something, the true or absolute position is `(10, 10, 0)`. So we can say that the translation operation after the call to `pushMatrix()` was reckoned with respect to the "new" temporary origin `(0, 10, 0)`.
+
+Every `pushMatrix()` call must have a corresponding `popMatrix()` call after you've done all your operations in the new local co-ordinate system. Nesting subsequent calls to `pushMatrix()` and `popMatrix()` allows you to "scope" transformations, just like with variables. Basically, it means that transformations have a local effect.
 
