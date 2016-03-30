@@ -285,7 +285,11 @@ for (each) row in the rows of the Table called t:
 
 # Exercise 4a 
 
-The goal of this exercise is to introduce some features of Processing that allow for object-oriented programming.
+The goal of this exercise is to introduce some features of Processing that allow for object-oriented programming. We'll do that by trying to achieve the same effect as Exercise 4 by different means.
 
-:book:  Write a new class called `Blob` which implements the `DisplayPrimitive` interface to display a sphere on the screen at `PVector location` with radius `int size`.
+Before we dive into the code, we have to introduce a new class unique to Processing that is exceptionally useful: `PVector`. It's so commonly used, we could even consider it a data type fundamental to Processing, like `String` or `ArrayList`.
+
+>  A `PVector` describes a two or three dimensional vector, specifically a Euclidean (also known as geometric) vector. A vector is an entity that has both magnitude and direction. The datatype, however, stores the components of the vector (x, y for 2D, and x, y, z for 3D). 
+
+> :book:  Write a new class called `Blob` which implements the `DisplayPrimitive` interface to display a sphere on the screen at `PVector location` with radius `int size`.
 
