@@ -226,6 +226,10 @@ From the PeasyCam documentation:
 
 > a mouse left-drag will rotate the camera around the subject, a right drag will zoom in and out, and a middle-drag will pan. A double-click restores the camera to its original position. **The PeasyCam is positioned on a sphere whose radius is the given distance from the look-at point. Rotations are around axes that pass through the looked-at point.**
 
-> :question:  
+The default looked-at point has implications for how we arrange our scene.
+
+> :question:  Run the sketch and move the camera around using the mouse. Notice that the camera is not directed at the cube we want to view. What is the location of the cube in 3D space? What is the location of the looked-at focal point of PeasyCam.
 
 > :book:  Change the arguments to the translate function so that the cube is now back in the center of the camera's notional field of view.
+
+(We can also add arguments to the PeasyCam constructor to change the looked-at point.) 
