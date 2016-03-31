@@ -361,7 +361,7 @@ interface DisplayPrimitive {
 }
 ```
 
-Now, we modify the class definitions of `Box` and `Blob` to reflect the fact that they implement this particular interface.
+Now, we modify the class definitions of `Box` and `Blob` to reflect the fact that they implement this particular interface, using the `implements` keyword.
 
 ```java
 class Box implements DisplayPrimitive {
@@ -373,5 +373,25 @@ class Blob implements DisplayPrimitive {
 }
 ```
 
+Then, we change our `ArrayList` declaration so that it expects to contain a list of `DisplayPrimitive` rather than any particular class (i.e. `Box` or `Blob`).
+
+```java
+ArrayList<DisplayPrimitive> display_primitives = new ArrayList<DisplayPrimitive>();
+
+void setup() {
+// et cetera
+display_primitives.add(b);       
+}
+```
 
 
+Finally, we have to change our type declarations in the fancy `for`-loop so that it refers to the interface, rather than any particular class.
+
+```java
+void draw() {
+  // et cetera
+  for (DisplayPrimitive dp : display_primitives) {
+    dp.display();
+  }
+}
+```
