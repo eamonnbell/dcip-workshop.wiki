@@ -2,8 +2,8 @@
 
 ## A note on this workshop
 
-- The goal of the workshop is to produce a 3D visualization of a toy dataset of Twitter status
-- The main way I will test your understanding of the material covered so far is to ask you to tweak the code examples I give in some way to change the output
+- The goal of the workshop is to produce a 3D visualization of a toy dataset of Twitter status updates.
+- The main way I will test your understanding of the material covered so far is to ask you to tweak the code examples I give in some way to change the output.
 - If you're stuck - don't worry! The workshop is designed to give you a taste of what's possible with Processing and to encourage you to follow up if you find it interesting.
 
 # Exercise 0
@@ -280,7 +280,7 @@ Before we dive into the code, we have to introduce a new class unique to Process
 
 > :question: What kinds of physical properties/quantities are suitable for representation in a `PVector`?
 
-The next thing we'll do introduce the syntax for creating classes in Processing. A class is a cookie-cutter for a thing of a certain kind. It provides the blueprints for complex objects which have (and I'm not using these terms in a technical way): 
+The next thing we'll do introduce the syntax for creating classes in Processing. A class is a cookie-cutter for a thing of a certain kind. It provides the blueprints for complex objects which have (and I'm not using these terms in any technical way): 
 
 - properties
 - behaviors
@@ -341,9 +341,37 @@ Phew. Don't worry about the details. Just remember that in this sketch there's a
 - add a variable declaration for the field `radius`
 - the constructor so that that it initializes the `radius` field with an integer  
 
-
 ## Interfaces
 
-If you have done any object-oriented programming before, you know that normally we would introduce the notion of class inheritance at this point. Instead, I want to introduce you to the concept of an `interface` in Java. 
+If you have done any object-oriented programming before, you know that normally we would introduce the notion of class inheritance at this point. Instead, I want to introduce you to the concept of an **interface** in Java. If a class is a kind of blueprint which specifies the expected **fields** and **methods** of an object, then an **interface** is a kind of blueprint for a class that specifies the names of the **methods** that classes (which implement that interface)  are expected to provide.
 
-We are motivated by the folli 
+Interfaces allow us to stipulate that we expect a certain group of classes to have some specific methods. It doesn't specify how the method should be implemented, or what it should do. Using an interface only acts as a promise that a class will implement those methods if called (collectively described as that class's interface).
+
+We have two classes now, `Box` and `Blob`. 
+
+:book:  Change the code inside the nested `for`-loops so that a new `Blob` is added to the `boxes` `ArrayList`. What happens? What does the error message mean?
+
+We want to modify the `ArrayList` in such a way that it supports adding classes that represent objects that we want to `.display()` on the screen, so that we can add `Box` or `Blob` or any other custom class we care to define after the fact.
+
+To do this, we first define the interface which promises that all classes which implement it will have a (static) `display()` method. The syntax for interface definition is similar to the syntax for class definition.
+
+```java
+interface DisplayPrimitive {
+  void display();
+}
+```
+
+Now, we modify the class definitions of `Box` and `Blob` to reflect the fact that they implement this particular interface.
+
+```java
+class Box implements DisplayPrimitive {
+  // et cetera
+}
+
+class Blob implements DisplayPrimitive {
+  // et cetera
+}
+```
+
+
+
