@@ -384,7 +384,6 @@ void setup() {
 }
 ```
 
-
 Finally, we have to change our type declarations in the fancy `for`-loop so that it refers to the interface, rather than any particular class.
 
 ```java
@@ -395,3 +394,7 @@ void draw() {
   }
 }
 ```
+
+> :book:  Test the flexibility of the `DisplayPrimitive` interface by creating your own custom class which `implements DisplayPrimitive` and replace the constructor on `Box` or `Blob` in the nested `for`-loop with your own object.
+
+> :question: In the context of a data visualization, what is the usefulness of the basic abstraction provided by the `DisplayPrimitive`?
