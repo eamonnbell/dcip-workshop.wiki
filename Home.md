@@ -239,37 +239,6 @@ Every `pushMatrix()` call must have a corresponding `popMatrix()` call after you
 
 Another way to think about stacking transformations is to notice that they can be used to group 3D objects in a scene, where groups are implicitly defined by the local scopes of transformations. That way, we can give objects in a group a common fate which is coherent with their identity as a collection. In turn, groups of groups (nested calls to `pushMatrix()`) can be used to move the groups wholesale throughout the space.
 
-# Exercise 5
-
-We need to start getting data into Processing. We will be reading data from a .csv (comma-separated values) file. We store data files in `data` subdirectory in the sketch folder. 
-
-> :book:  Take a look at the demo data [here](https://github.com/eamonnbell/dcip-workshop/blob/master/ex5/data/data.csv).
-
-Fortunately, Processing provides built-in objects and methods for reading tabular data from the disk. 
-
-This example, though short, introduces some important concepts in Java/Processing.
-
-> :question:  If `int number_of_balloons;` tells Processing that the variable `number_of_balloons` is of type `int` (integer = whole number), what does `Table t;` do? 
-
-Notice that this object declaration is outside any of the core function definitions. This is because we need it to be "visible" to both the `setup()` function, and later, the `draw()` function (even though there's nothing there yet).
-
-`loadTable()` is a convenience function that returns a `Table` object. The first argument to `loadTable()` says where the file is located; the second argument to `loadTable()` is optional. If it's included, and set to `"header"`, then the table loader knows that the first row of the .csv file being loaded contains the column header names.
-
-## Fancy `for` loops (again)
-
-> :question:  Examine the snippet of code below. What functions have you seen before? What do they do? Can you guess what this snippet does?
-
-The colon can be read as "in". So:
-
-for (each) row in the rows of the Table called t:
-  - print to the console the contents of the "amount" field (understood as an int)
-
-```java
- for (TableRow row : t.rows()) {
-    println(row.getInt("amount"));
-  }  
-```
-
 # Exercise 4a 
 
 The goal of this exercise is to introduce some features of Processing that allow for object-oriented programming. We'll do that by trying to achieve the same effect as Exercise 4 by different means.
@@ -398,3 +367,35 @@ void draw() {
 > :book:  Test the flexibility of the `DisplayPrimitive` interface by creating your own custom class which `implements DisplayPrimitive` and replace the constructor on `Box` or `Blob` in the nested `for`-loop with your own object.
 
 > :question: In the context of a data visualization, what is the usefulness of the basic abstraction provided by the `DisplayPrimitive`?
+
+# Exercise 5
+
+We need to start getting data into Processing. We will be reading data from a .csv (comma-separated values) file. We store data files in `data` subdirectory in the sketch folder. 
+
+> :book:  Take a look at the demo data [here](https://github.com/eamonnbell/dcip-workshop/blob/master/ex5/data/data.csv).
+
+Fortunately, Processing provides built-in objects and methods for reading tabular data from the disk. 
+
+This example, though short, introduces some important concepts in Java/Processing.
+
+> :question:  If `int number_of_balloons;` tells Processing that the variable `number_of_balloons` is of type `int` (integer = whole number), what does `Table t;` do? 
+
+Notice that this object declaration is outside any of the core function definitions. This is because we need it to be "visible" to both the `setup()` function, and later, the `draw()` function (even though there's nothing there yet).
+
+`loadTable()` is a convenience function that returns a `Table` object. The first argument to `loadTable()` says where the file is located; the second argument to `loadTable()` is optional. If it's included, and set to `"header"`, then the table loader knows that the first row of the .csv file being loaded contains the column header names.
+
+## Fancy `for` loops (again)
+
+> :question:  Examine the snippet of code below. What functions have you seen before? What do they do? Can you guess what this snippet does?
+
+The colon can be read as "in". So:
+
+for (each) row in the rows of the Table called t:
+  - print to the console the contents of the "amount" field (understood as an int)
+
+```java
+ for (TableRow row : t.rows()) {
+    println(row.getInt("amount"));
+  }  
+```
+
