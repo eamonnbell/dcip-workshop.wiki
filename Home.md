@@ -405,7 +405,22 @@ for (each) row in the rows of the Table called t:
 
 # Exercise 6
 
-This exercise is a combination of the drawing system developed in Exercise 4c and the data ingestion code from Example 5.
+This exercise is a combination of the drawing system developed in Exercise 4b and the data ingestion code from Exercise 5. Let's focus on the guts of the exercise that are most new.
 
+```java
+// ...
+  t = loadTable("data/data.csv", "header");
+  
+  for (TableRow row : t.rows()) {
+    PVector random_location = PVector.random3D();
+    random_location.mult(100);
+    Box b = new Box(random_location);
+    display_primitives.add(b);
+  }
+// ... 
+```
 
+> :question: What do you think the method `PVector.random3D()` returns? We know that it has to return a `PVector` (what's that?) because of the type declaration `PVector`. We're multiplying it by a scalar... What is the scalar and why? To find out, change the scalar factor to 1 and observe the effect.
+
+> :question: Based on your reasoning about all the elements included in the sketch so far, what does this entire sketch do?
 
