@@ -379,8 +379,8 @@ Then, we change our `ArrayList` declaration so that it expects to contain a list
 ArrayList<DisplayPrimitive> display_primitives = new ArrayList<DisplayPrimitive>();
 
 void setup() {
-// et cetera
-display_primitives.add(b);       
+  // et cetera
+  display_primitives.add(b);       
 }
 ```
 
