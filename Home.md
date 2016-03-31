@@ -368,9 +368,9 @@ void draw() {
 
 > :question: In the context of a data visualization, what is the usefulness of the basic abstraction provided by the `DisplayPrimitive`?
 
-# Exercise 4c
+# Exercise 4b
 
-Exercise 4c is just the completed `DisplayPrimitive` implementation of the drawing system.
+Exercise 4b is just the completed `DisplayPrimitive` implementation of the drawing system.
 
 # Exercise 5
 
