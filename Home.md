@@ -313,10 +313,28 @@ class Box {
 }
 ```
 
+Now, we need to look at what happens in the code for `ex4a` now that we have this class defined. First things, notice the variable declarations at the top of the file. There's a new syntax we haven't seen before:
+
+```java
+ArrayList<Box> boxes = new ArrayList<Box>();
+```
+
+This is a more complicated type declaration which says: 
+
+- there's going to be an `ArrayList` (basically a list)...
+- which is only allowed have instances of class `Box` inside
+- and it's called `boxes`
+- and its initial value is an empty list which can only handle `Box` objects
+
+Phew. Don't worry about the details. Just remember that in this sketch there's a list of boxes (called `boxes`) that every function can "see" and update using a method called `.add()`.
+
 > :book:  Write a new class called `Blob` which displays a sphere on the screen at `PVector location` with radius `int radius`. You are going to have to change: 
 - add a variable declaration for the field `radius`
 - the constructor so that that it initializes the `radius` field with an integer  
 
 
+## Interfaces
 
+If you have done any object-oriented programming before, you know that normally we would introduce the notion of class inheritance at this point. Instead, I want to introduce you to the concept of an `interface` in Java. 
 
+We are motivated by the folli 
