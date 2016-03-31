@@ -285,7 +285,14 @@ The next thing we'll do introduce the syntax for creating classes in Processing.
 
 So a car has a bunch of properties: stick-shift or automatic; two-wheel or all-wheel drive; maximum speed; number of seats... We use variables to keep track of these kinds of properties in a class which models a car. When variables are used in this way, inside a class, they are sometimes called **fields**.
 
-It also has a load of behaviors. We define functions inside the car class to perform these behaviors. Functions defined inside classes are sometimes called **methods**.
+It also has a load of behaviors. We define functions inside the car class to perform these behaviors. Functions defined inside classes are sometimes called **methods**. There is a special syntax for calling class methods. If we have an instance of a `Car` class called `my_car`, and `Car` models the driving behavior with a method called `drive`, we use the "dot syntax" to call that method as in:
+
+```java
+// Declaration and constructor call
+Car my_car = new Car();
+
+my_car.drive();
+```
 
 A little bit like when started using Processing and we had to defined some special functions (`setup()` and `draw()`), to code a fully functioning class in Processing (Java), we are obliged to define a special method that had has the same name as the class. This special function is called the **constructor**. It is like the "boot-up" sequence for the class anytime it gets instantiated.
 
