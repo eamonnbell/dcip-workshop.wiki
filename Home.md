@@ -368,6 +368,10 @@ void draw() {
 
 > :question: In the context of a data visualization, what is the usefulness of the basic abstraction provided by the `DisplayPrimitive`?
 
+# Exercise 4c
+
+Exercise 4c is just the completed `DisplayPrimitive` implementation of the drawing system.
+
 # Exercise 5
 
 We need to start getting data into Processing. We will be reading data from a .csv (comma-separated values) file. We store data files in `data` subdirectory in the sketch folder. 
@@ -398,4 +402,10 @@ for (each) row in the rows of the Table called t:
     println(row.getInt("amount"));
   }  
 ```
+
+# Exercise 6
+
+This exercise is a combination of the drawing system developed in Exercise 4c and the data ingestion code from Example 5.
+
+
 
