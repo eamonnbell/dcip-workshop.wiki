@@ -424,3 +424,6 @@ This exercise is a combination of the drawing system developed in Exercise 4b an
 
 > :question: Based on your reasoning about all the elements included in the sketch so far, what does this entire sketch do?
 
+# Exercise 7 
+
+The whole point about data visualization is that we want
