@@ -313,7 +313,9 @@ class Box {
 }
 ```
 
-> :book:  Write a new class called `Blob` which implements the `DisplayPrimitive` interface to display a sphere on the screen at `PVector location` with radius `int size`.
+> :book:  Write a new class called `Blob` which displays a sphere on the screen at `PVector location` with radius `int radius`. You are going to have to change: 
+- add a variable declaration for the field `radius`
+- the constructor so that that it initializes the `radius` field with an integer  
 
 
 
