@@ -46,9 +46,11 @@ Functions like `println()` do stuff. The stuff it does is already pre-determined
 
 But you can define your own functions that do stuff. Mostly by calling on other functions, but it's still useful. The syntax for function definition involves brackets - the curly one: `{`. It looks something like this:
 
-     void my_function_name() {
-          // stuff my_function does
-     };
+```java
+void my_function() {
+    // stuff my_function does
+};
+```
 
 The keyword `void` indicates that the function does not provide a result to its caller.
 
