@@ -426,4 +426,13 @@ This exercise is a combination of the drawing system developed in Exercise 4b an
 
 # Exercise 7 
 
-The whole point about data visualization is that we want
+The whole point about data visualization is make the visual elements of the display correspond to properties of the data. In this exercise we aim to change the size of the visual element corresponding to each row of the data table in accordance with the `amount` field. If the amount is large: draw a large box. To accommodate this, we need to update the `Box` class so that it doesn't use a hard-coded size. We can write multiple constructors for different situations, so we've done that.
+
+```java
+Box(PVector location_, PVector size_) {
+    location = location_;
+    size = size_;
+}
+```
+
+Now, when a `Box` is constructed with one argument, it will default to a size of 15 in each dimension. When a `Box` is constructed with two arguments, it will expect both a `location` and `size` `PVector`.
