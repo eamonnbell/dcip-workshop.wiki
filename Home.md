@@ -436,3 +436,17 @@ Box(PVector location_, PVector size_) {
 ```
 
 Now, when a `Box` is constructed with one argument, it will default to a size of 15 in each dimension. When a `Box` is constructed with two arguments, it will expect both a `location` and `size` `PVector`.
+
+Then, we need to modify the code that runs in the fancy `for`-loop as it iterates through the rows of the table. We ask the table object for an integer representation of the value in the `amount` column for each row...
+
+```java
+int amount = row.getInt("amount");
+// ... initialize a PVector with that amount in each component of the vector 
+PVector size = new PVector(amount, amount, amount);
+
+// ... initialize a new Box using the new two-argument constructor
+Box b = new Box(random_location, size);
+
+// ... and add that Box to the list of display_primitives as before
+display_primitives.add(b);
+```
