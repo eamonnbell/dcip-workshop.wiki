@@ -453,6 +453,17 @@ display_primitives.add(b);
 
 ## Scaling objects
 
+In this example, we just use the value of the `amount` column directly to set the size of the displayed element. But what if that value is very large? Or very small? The scale of the data matters; in almost all instances you will have to rescale the input data when it is being used to modify a display element parameter. Fortunately, Processing provides a `map()` function which takes a number of arguments to linearly rescale a variable from one range to another. 
+
+For example, if integer `some_data` to be represented by the size of a display element ranges from 25 to 5000, we might want to have that reflected by the size of an object, whose minimum size is 10 pixels (or whatever) and maximum size is 50 pixels. We would write code like the following:
+
+```java
+int some_data;
+float size = map(some_data, 25, 5000, 10, 50);
+```
+
+You might have realized that we have to know in advance the max and min values that we expect `some_data` to have. Because of time, we can't go into how we can get (or estimate) that information in advance, suffice to say that more complicated data structures or custom might be useful for storing and scaling data in this way. 
+
 ## Positioning objects in space
 
 # Exercise 8
