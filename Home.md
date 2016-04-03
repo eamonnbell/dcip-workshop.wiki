@@ -470,6 +470,11 @@ So now we have a size for the object that represents the data in some way, how a
 
 In Exercise 7, we assign the cubes to a random location on the sphere of radius 100 which has its center on the origin. To achieve this we use a `PVector` class method called `random3D()` which returns a three-dimensional `PVector` that is situated somewhere on the unit sphere. Then we call the method `mult(100)` on this `PVector`, which performs (in-place) scalar multiplication on that vector.
 
+```java
+PVector random_location = PVector.random3D();
+random_location.mult(100);
+```
+
 # Exercise 8
 
 The final exercise is a visualization of some simple Twitter data. While there's a lot more code, most of the functions and designs used will be familiar.
