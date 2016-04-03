@@ -450,3 +450,26 @@ Box b = new Box(random_location, size);
 // ... and add that Box to the list of display_primitives as before
 display_primitives.add(b);
 ```
+
+## Scaling objects
+
+## Positioning objects in space
+
+# Exercise 8
+
+The final exercise is a visualization of some simple Twitter data. While there's a lot more code, most of the functions and designs used will be familiar.
+
+## The data
+
+The `data/` directory contains a number of .csv files with the data to be visualized.
+
+The `users.csv` contains:
+
+- the user's handle
+- the user's reach (number of followers)
+- the user's party affiliation
+
+For each user (US presidential nominees on Twitter) we have one file containing 5 of their most recent tweets, one per row:
+
+- the tweet text
+- the tweet's reach (number of retweets)
