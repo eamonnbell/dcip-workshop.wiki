@@ -466,6 +466,10 @@ You might have realized that we have to know in advance the max and min values t
 
 ## Positioning objects in space
 
+So now we have a size for the object that represents the data in some way, how about the position of the object? Position in space is useful for representing ordinal relationships like chronology, relative strength/correlation etc. In the present workshop we won't develop any spatial layout methods (though see my repo [here](https://github.com/eamonnbell/dcip-oculus) for some examples).
+
+In Exercise 7, we assign the cubes to a random location on the sphere of radius 100 which has its center on the origin. To achieve this we use a `PVector` class method called `random3D()` which returns a three-dimensional `PVector` that is situated somewhere on the unit sphere. Then we call the method `mult(100)` on this `PVector`, which performs (in-place) scalar multiplication on that vector.
+
 # Exercise 8
 
 The final exercise is a visualization of some simple Twitter data. While there's a lot more code, most of the functions and designs used will be familiar.
