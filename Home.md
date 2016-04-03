@@ -318,7 +318,7 @@ Interfaces allow us to stipulate that we expect a certain group of classes to ha
 
 We have two classes now, `Box` and `Blob`. 
 
-:book:  Change the code inside the nested `for`-loops so that a new `Blob` is added to the `boxes` `ArrayList`. What happens? What does the error message mean?
+> :book:  Change the code inside the nested `for`-loops so that a new `Blob` is added to the `boxes` `ArrayList`. What happens? What does the error message mean?
 
 We want to modify the `ArrayList` in such a way that it supports adding classes that represent objects that we want to `.display()` on the screen, so that we can add `Box` or `Blob` or any other custom class we care to define after the fact.
 
