@@ -129,11 +129,11 @@ Just as there are special event handler functions with reserved names there are 
 
 `ellipse()` draws an ellipse centered around the co-ordinates specified in the first two **arguments**. An ellipse has a semi-major and a semi-minor radius. These are specified in the next two arguments to the function.
 
-> :question: An circle is a special case of an ellipse such the major and minor axes are __________
+A circle is a special case of an ellipse where the semi-major and semi-minor radius are the same.
 
 > :book: Modify the code so that the `ellipse()` function so that instead of drawing blue circles when the mouse is dragged, it draws an oval shape of the color of your choice.
 
-> :book:  Did you notice the "extra" fourth argument to the `color()` function? Fiddle with it and find out what it does.
+> :book:  Did you notice the "extra" fourth argument to the `fill()` function? Fiddle with it and find out what it does.
 
 # Exercise 2
 
