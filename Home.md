@@ -497,3 +497,9 @@ For each user (US presidential nominees on Twitter) we have one file containing 
 
 - the tweet text
 - the tweet's reach (number of retweets)
+
+## Tasks
+
+:question: 
+
+:book: Modify the code which adds the spheres representing tweets to the scene. The size of the sphere should correspond to the number of retweets that each tweet recieved. This data is contained in the `data/` directory, in the `retweet_count` field for each user's list of tweets.
