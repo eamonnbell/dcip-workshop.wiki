@@ -221,6 +221,10 @@ The default looked-at point has implications for how we arrange our scene.
 
 (We can also add arguments to the PeasyCam constructor to change the looked-at point.) 
 
+# Exercise 3
+
+Exercise 3 is an example of the use of `translate()` within a `for`-loop to build up an object that is a composite of a number of simpler 3D drawing functions - in this case: `box()`.
+
 # Exercise 4
 
 The goal of this exercise is to introduce the functions `pushMatrix()` and `popMatrix()`. 
