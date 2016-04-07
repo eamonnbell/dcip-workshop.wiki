@@ -500,6 +500,10 @@ For each user (US presidential nominees on Twitter) we have one file containing 
 
 ## Tasks
 
-:question: 
+> :question: Study `ex8.pde`. There are a number of variables that are declared in such a way that they are visible to every function in the sketch. What are the names of these 5 variables and what information do they store?
 
-:book: Modify the code which adds the spheres representing tweets to the scene. The size of the sphere should correspond to the number of retweets that each tweet recieved. This data is contained in the `data/` directory, in the `retweet_count` field for each user's list of tweets.
+> :question: How many `for`-loops are used in this exercise? Are any of them nested inside each other? For each `for`-loop describe its behavior verbally and place that in the larger context of the goals of the visualization.
+
+> :book: Modify the code so that Twitter users are represented in the scene by `Box` objects instead of `Blob` objects.
+
+> :book: Modify the code which adds the spheres representing tweets to the scene. The size of the sphere should correspond to the number of retweets that each tweet received. This data is contained in the `data/` directory, in the `retweet_count` field for each user's list of tweets.
